@@ -1,0 +1,49 @@
+# Keil / MDK build outputs
+Objects/
+Listings/
+*.o
+*.obj
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.elf
+*.htm
+*.lnp
+*.sct
+*.dep
+
+# Keil / uVision local user state
+*.uvguix.*
+*.uvgui.*
+*.uvgui_*
+*.uvopt
+*.uvoptx
+JLinkLog.txt
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Reinforcement learning generated artifacts
+ppo_motor_tensorboard/
+*.tfevents.*
+ppo_adaptive_pid_model.zip
+result.txt
+
+# Codex / document extraction scratch files
+.codex_docx_extract/
+.codex_docx_extract_current/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
